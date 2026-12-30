@@ -73,7 +73,7 @@ Copy `SKILL.md` into your agent's skills folder, or install it from the Agensi l
   input, shipped with a 150-test suite. Use the manual edition to try the method; pick the
   paid edition when you want it automated and repeatable.
 
-Paid edition on Agensi: [KDP & EPUB Prep](https://www.agensi.io/skills/kdp-epub-prep-valid-fixed-epub-3-fast).
+Paid edition on Agensi: [KDP & EPUB Prep](https://www.agensi.io/skills/kindle-epub-fixer-pass-kdp-validation-first-try).
 
 ## Honest limits
 
